@@ -1,0 +1,270 @@
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Fix&Pub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { 
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: #e6b514;
+            text-decoration: underline;
+        }
+
+        .menu h4:hover {
+            text-decoration: underline;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icon {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border-radius: 50%;
+        }
+
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            background-color: #333;
+            padding: 10px 0;
+            margin-top: 10px;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scrollRight 15s linear infinite;
+        }
+
+        .marquee-container:hover .marquee-text {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollRight {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .button2:hover {
+            box-shadow: 0 12px 16px 0 rgba(200, 210, 20, 0.24),0 17px 50px 0 rgba(0,0,0,0.19);
+            background-color: rgb(196, 224, 14);
+        }
+
+        .img {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        form {
+    margin-bottom: 20px;
+        }
+
+        form input[type="text"] {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+        }
+
+        form select {
+        border-radius: 5px;
+        font-size: 14px;
+        }
+
+        button {
+        background-color: #e6b514;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        }
+
+        button:hover {
+        background-color: #ffcc00;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .flex-container {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin-top: 40px;
+        flex-wrap: wrap;
+        }
+
+        .order-form, .payment-info {
+        width: 450px;
+        }
+
+        .payment-info {
+        background-color: #f2f2f2;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 16px;
+        }
+
+        .payment-info img {
+        width: 200px;
+        margin-top: 10px;
+        border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <div class="nav-container">
+        <div class="logo">Fix & Pub</div>
+        
+        <div class="menu">
+            <a href="index.html">หน้าหลัก</a>
+            <a href="products.html">สินค้า</a>
+            <a href="accessories.html">อุปกรณ์เสริม</a>
+            <a href="contact.html">ติดต่อร้าน</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <div class="icons">
+            <div class="icon" title="Search"></div>
+            <div class="icon" title="Profile"></div>
+            <div class="icon" title="Cart"></div>
+        </div>
+    </div>
+</main>
+
+<div>
+    <div style="text-align: center;">
+    <h1>รายการสั่งซื้อ / ชําระเงิน </h1>
+</div>
+
+<div>
+    <div style="text-align: center;">
+<form>
+    <h3>ข้อมูลติดต่อ</h3>
+    <h3>Email</h3><input type="text" style="width: 30%;">
+</form>
+</div>
+
+<div>
+    <div style="text-align: center;">
+        <h3>ที่อยู่การจัดส่ง</h3>
+</div>
+
+<div>
+    <div style="text-align: center;">
+    <label for="province">จังหวัด</label><br>
+    <select id="province" name="province" style="width:30%; padding:8px; margin:8px 0;">
+        <option value="พังงา">พังงา</option>
+    </select><br>
+</div>
+
+<div style="display: flex; justify-content: center; margin-top: 20px;">
+    <form style="display: flex; gap: 20px; align-items: flex-start;">
+        <div style="display: flex; flex-direction: column; text-align: left;">
+            <input type="text" id="fname" name="fname" value="ชื่อจริง">
+        </div>
+
+        <div style="display: flex; flex-direction: column; text-align: left;">
+            <input type="text" id="lname" name="lname" value="นามสกุล">
+        </div>
+    </form>
+</div>
+
+<div>
+    <div style="text-align: center;">
+<form>
+    <h3>ที่อยู่ปัจจุบัน</h3><input type="text" style="width: 30%;">
+</form>
+</div>
+
+<div style="display: flex; justify-content: center; margin-top: 20px;">
+    <form style="display: flex; gap: 20px; align-items: flex-start;">
+        <div style="display: flex; flex-direction: column; text-align: left;">
+            <input type="text" id="fname" name="fname" value="เมือง">
+        </div>
+
+        <div style="display: flex; flex-direction: column; text-align: left;">
+            <input type="text" id="lname" name="lname" value="รหัสไปรษณีย์">
+        </div>
+    </form>
+</div>
+
+<div>
+    <div style="text-align: center;">
+    <h3>เบอร์โทร</h3><input type="text" style="width: 10%;">
+</div>
+
+<div class="flex-container">
+    <div class="order-form">
+        <div style="text-align: center;">
+            <h1>รายการสั่งซื้อ / ชำระเงิน </h1>
+        </div>
+    </div>
+
+    <div class="payment-info">
+        <h3>ช่องทางชำระเงิน</h3>
+        <p><strong>ธนาคาร:</strong> ไทยพาณิชย์ (SCB)</p>
+        <p><strong>เลขบัญชี:</strong> 123-456789-0</p>
+        <p><strong>ชื่อบัญชี:</strong> นาย ณัฐภูมิ แสงแก้ว</p>
+        <p>!!กรุณาแนบหลักฐานการโอนหลังชำระเงินทุกครั้ง!!</p>
+        <img src="order/เทสระบบ_qrcode.png" alt="QR Code สำหรับชำระเงิน">
+    </div>
+</div>
+
+<div>
+    <div style="text-align: center; margin-top: 2%;">
+    <button>ส่งข้อมูล</button>
+</div>
+
+  <div style="text-align: center; padding: 20px; border-top: 1px solid #ccc;">
+  <a href="https://www.facebook.com/NattaPoom49?locale=th_TH" target="_blank" style="margin: 0 15px; color: black; font-size: 24px;">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="https://www.instagram.com/nattapoom_ae/" target="_blank" style="margin: 0 15px; color: black; font-size: 24px;">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>

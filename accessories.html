@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Fix&Pub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { 
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: #e6b514;
+            text-decoration: underline;
+        }
+
+        .menu h4:hover {
+            text-decoration: underline;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icon {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border-radius: 50%;
+        }
+
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            background-color: #333;
+            padding: 10px 0;
+            margin-top: 10px;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scrollRight 15s linear infinite;
+        }
+
+        .marquee-container:hover .marquee-text {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollRight {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .button2:hover {
+            box-shadow: 0 12px 16px 0 rgba(200, 210, 20, 0.24),0 17px 50px 0 rgba(0,0,0,0.19);
+            background-color: rgb(196, 224, 14);
+        }
+
+        .img {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .products.gard {
+            max-width: 300px;
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .products.gard img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .products.gard h3 {
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .products.gard p {
+            margin: 5px 0;
+        }
+
+        .products.gard button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .products.gard button:hover {
+            background-color: #e6b514;
+            color: black;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <div class="nav-container">
+        <div class="logo">Fix & Pub</div>
+        
+        <div class="menu">
+            <a href="index.html">หน้าหลัก</a>
+            <a href="products.html">สินค้า</a>
+            <a href="accessories.html">อุปกรณ์เสริม</a>
+            <a href="contact.html">ติดต่อร้าน</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <div class="icons">
+            <div class="icon" title="Search"></div>
+            <div class="icon" title="Profile"></div>
+            <div class="icon" title="Cart"></div>
+        </div>
+    </div>
+</main>
+
+<div>
+    <div style="text-align: center;">
+        <h1> สินค้าเพิ่มเติม / แบต </h1>
+    </div>
+
+    <div class="product-container">
+
+       <div class="products gard">
+    <img src="accessories/b3.jpg" alt="iPhone charging set">
+    <h3>iPhone Charging Set</h3>
+    <p>อะแดปเตอร์ USB-C กำลังไฟ 20W (ของแท้ Apple)</p>
+    <p>สายชาร์จ Type-C to Lightning ความยาว 1 เมตร</p>
+    <p>รองรับ Fast Charge สำหรับ iPhone/iPad</p>
+    <p>วัสดุแข็งแรง ทนความร้อน</p>
+    <p>รับประกันสินค้า 6 เดือน</p>
+    <a href="Order.html"><button>ซื้อสินค้า</button></a>
+</div>
+
+<div class="products gard">
+    <img src="accessories/b1.jpg" alt="AirPods">
+    <h3>AirPods (3rd Gen)</h3>
+    <p>ระบบเสียง Spatial Audio / Adaptive EQ</p>
+    <p>กันน้ำ IPX4 ทั้งหูฟังและเคส</p>
+    <p>แบตเตอรี่ใช้งานได้นานถึง 30 ชม. (รวมเคส)</p>
+    <p>รองรับชาร์จไร้สาย MagSafe</p>
+    <p>เชื่อมต่ออัตโนมัติกับอุปกรณ์ Apple</p>
+    <a href="Order.html"><button>ซื้อสินค้า</button></a>
+</div>
+
+<div class="products gard">
+    <img src="accessories/b2.jpg" alt="Battery PISEN">
+    <h3>Battery PISEN 20000mAh</h3>
+    <p>ความจุสูง 20,000mAh รองรับ Fast Charge</p>
+    <p>พอร์ต USB-C, USB-A (2 ช่อง) / ชาร์จได้ 3 เครื่องพร้อมกัน</p>
+    <p>ชิปควบคุมอัจฉริยะ ป้องกันไฟเกิน/ลัดวงจร</p>
+    <p>หน้าจอ LED บอกระดับแบต</p>
+    <p>รับประกันสินค้า 1 ปี</p>
+    <a href="Order.html"><button>ซื้อสินค้า</button></a>
+</div>
+
+
+    </div>
+</div>
